@@ -1,0 +1,270 @@
+====================================================================
+CATATAN PERINTAH USER - PERSONAL WEBSITE (NOCTURNE EDITION)
+Disimpan: 2026-12-17
+Folder: /mnt/DATA/proyek/Personal-Website-main
+====================================================================
+
+Dokumen ini merangkum semua permintaan/perintah user selama sesi
+pengembangan website ini, diurutkan berdasarkan waktu.
+
+--------------------------------------------------------------------
+1. BUAT CLAUDE.md
+--------------------------------------------------------------------
+Perintah:
+"Buat CLAUDE.md di root project untuk dokumentasi project bagi
+Claude session berikutnya."
+
+Detail yang diminta:
+- Section: ringkasan project, tech stack, struktur folder, perintah
+  penting, konvensi kode, halaman/konten, roadmap, aturan kerja AI
+  agent, hal yang perlu dihindari, catatan/pertanyaan terbuka.
+- Baca seluruh file project dan git history terlebih dahulu.
+- Jangan mengarang informasi; gunakan "BELUM DIKETAHUI" bila tidak
+  diketahui.
+- Baca file:
+  /home/tenkai/Obsidian Vault/3-Projects/WEB_PORTO/Portfolio Website Content.md
+- Output Markdown maksimal sekitar 150 baris dan sertakan ringkasan
+  serta pertanyaan.
+
+--------------------------------------------------------------------
+2. BACA ULANG VAULT OBSIDIAN
+--------------------------------------------------------------------
+Perintah:
+"oke coba kamu baca kemabali vault"
+
+Tindakan:
+- Membaca ulang /home/tenkai/Obsidian Vault/3-Projects/WEB_PORTO/
+  Portfolio Website Content.md.
+
+--------------------------------------------------------------------
+3. BACA FILE REDISAIN
+--------------------------------------------------------------------
+Perintah:
+"coba kamu juga baca yang satu lagi nama ya redisain"
+
+Tindakan:
+- Membaca /home/tenkai/Obsidian Vault/3-Projects/WEB_PORTO/Redisain.md
+  (spesifikasi redesign Nocturne: palet, typography, struktur 7 section,
+  animasi, responsive, roadmap).
+
+--------------------------------------------------------------------
+4. TANYA URUTAN PEKERJAAN
+--------------------------------------------------------------------
+Perintah:
+"oke mana sabiak ya saya mulai perbaiak contenct atau redesian dulu"
+
+Tindakan:
+- Memberi saran urutan pengerjaan konten vs redesign.
+
+--------------------------------------------------------------------
+5. PERBAIKI KONTEN SESUAI MD
+--------------------------------------------------------------------
+Perintah:
+"oke coba kamu perbaikai oontect saya dan sesuikana dengan md yang telah kamu baca"
+
+Tindakan:
+- Menyesuaikan konten HTML dengan content brief Obsidian.
+
+--------------------------------------------------------------------
+6. JELASKAN REDESAIN
+--------------------------------------------------------------------
+Perintah:
+"oke meri rediasain coba kamu jelaskan apa saja apakan kamu perbaiaki dan apakah ada bebrapa assest yang pelu saya tambahakan"
+
+Tindakan:
+- Menjelaskan perubahan redesign dan asset yang perlu ditambahkan user.
+
+--------------------------------------------------------------------
+7. ASSET BARU DARI USER
+--------------------------------------------------------------------
+Perintah:
+"oke saya udah add /mnt/DATA/proyek/Personal-Website-main/Video/city-skyline.mp4 city background ya dalam bentuk mp4 dan untuk loga ya udah images/Nocturnelogofarmers13-removebg-hd.png"
+
+Tindakan:
+- Menggunakan video city-skyline.mp4 sebagai background Home.
+- Menggunakan logo Nocturne sebagai logo navbar.
+
+--------------------------------------------------------------------
+8. PERBAIKI WARNA SECTION
+--------------------------------------------------------------------
+Perintah:
+"saya rasa di about dan educaiton warna backgourd ya belum berubah serat cerfikasion ya masi belum berubah language serta project yah masi belum bisa kamu perbaiki itu"
+
+Tindakan:
+- Menerapkan palet Nocturne ke section About, Education,
+  Certifications, Languages, dan Projects.
+
+--------------------------------------------------------------------
+9. PISAHKAN HOME DAN PROFILE
+--------------------------------------------------------------------
+Perintah:
+"nah kamu parbaiki di mana home page itu hanya ada backgound dan ada tulisan welcome nah jadi pas awal awal itu keliatan simatic gitu terus untuk foto saya tulisan ya bisa kamu buat page baru di bawah ya oke"
+
+Tindakan:
+- Home menjadi landing sinematik: hanya background video + welcome.
+- Foto profil dan tulisan dipindah ke section baru "resident"
+  (id="about") di bawah Home.
+
+--------------------------------------------------------------------
+10. PERBESAR LOGO / AVAILABILITY
+--------------------------------------------------------------------
+Perintah:
+"coba kamu perbaiki logo Availability itu saya rasa size terlalu kecil dan susuah untuk di liaht bisa kamu pebesaran dan berikan saran"
+
+Tindakan:
+- Memperbesar elemen yang dimaksud dan memberi saran.
+
+--------------------------------------------------------------------
+11. PERBAIKI SOCIAL MEDIA LINKS
+--------------------------------------------------------------------
+Perintah:
+"bukan maksud saya login linkdin gtiuh dan lain lain ya itu terlalu kecil dan rapat coba kamu rapikan"
+
+Tindakan:
+- Memperbesar dan merapikan icon social media (LinkedIn, GitHub,
+  Email, Medium).
+
+--------------------------------------------------------------------
+12. GLASSMORPHISM WELCOME PANEL
+--------------------------------------------------------------------
+Perintah:
+"untuk home ya bisa kamu perbaiki di mana tulisan ya kasi backgourn glass gitu biar tampilan backgour ya gak kektutup dan rapi gitu"
+
+Tindakan:
+- Menambahkan efek glassmorphism pada panel welcome.
+
+--------------------------------------------------------------------
+13. PERKECIL WELCOME PANEL & HEADING
+--------------------------------------------------------------------
+Perintah:
+"saya rasa kebasran itu dan juga itu tulisan walcome ya kebasaran Saya ingin melakukan redesign pada bagian Home / Hero Section website portfolio pribadi saya yang bernama Nocturne. Saya ingin tampilan yang jauh lebih clean, minimalis, elegan, modern, dan profesional. Saat ini hero section terlihat terlalu kosong, panel utama terlalu besar, dan ukuran heading terlalu mendominasi layar."
+
+Tindakan:
+- Mengecilkan panel welcome dan heading.
+- Merapikan layout agar clean, minimalis, elegan, modern, profesional.
+
+--------------------------------------------------------------------
+14. NAVBAR KETUTUPAN SAAT SCROLL
+--------------------------------------------------------------------
+Perintah:
+"kenapa nav bar ya pas saya cscrool malah malah ketutupan sama isi ya coba kamu perbaiki itu"
+
+Tindakan:
+- Memperbaiki z-index/stacking context navbar.
+
+--------------------------------------------------------------------
+15. NAVBAR MASIH KETUTUPAN
+--------------------------------------------------------------------
+Perintah:
+"masih udah saya buak apalgi pas saya buka project malalui scrool"
+
+Tindakan:
+- Memperbaiki ulang layering navbar, terutama saat scroll ke Projects.
+
+--------------------------------------------------------------------
+16. PERBAIKI CSS NAVBAR (3 MASALAH)
+--------------------------------------------------------------------
+Perintah:
+"Ada tiga hal yang ingin aku benahi: 1. .home .navbar didefinisikan dua kali dengan properti yang saling tumpang tindih. 2. .home.active .navbar menjalankan animateMenu setiap class active ditambahkan. 3. Navbar belum memiliki pengaturan lebar dan jarak yang cukup adaptif untuk banyak menu. 1. Ganti CSS navbar lama Hapus bagian mulai dari .home .navbar { sampai dengan @keyframes animateMenu dan ganti dengan ini: . Perbaiki responsive navbar Tambahkan CSS ini di bagian paling bawah stylesheet agar aturan mobile lama tidak bertabrakan."
+
+Tindakan:
+- Menghapus duplikasi .home .navbar dan @keyframes animateMenu.
+- Mengganti dengan satu blok navbar adaptif.
+- Menambahkan override responsive di bagian bawah stylesheet.
+
+--------------------------------------------------------------------
+17. ULANGI PERBAIKAN NAVBAR (BACA STYLE.CSS)
+--------------------------------------------------------------------
+Perintah:
+"kan bisa kamu baca itu style css saya coba kamu pebaiaki Ada tiga hal yang ingin aku benahi: ..."
+
+Tindakan:
+- Membaca style.css dan memperbaiki navbar sesuai 3 masalah tersebut.
+
+--------------------------------------------------------------------
+18. PROJECT MENUTUPI NAVBAR
+--------------------------------------------------------------------
+Perintah:
+"coba kamu perbaiki bagaian project agar tidak menipah navbar"
+
+Tindakan:
+- Memperbaiki stacking section Projects agar tidak menutupi navbar.
+
+--------------------------------------------------------------------
+19. WELCOME MENUTUPI NAVBAR
+--------------------------------------------------------------------
+Perintah:
+"dan itu walcome ya coba turnin kayak nutup tu sama navbar"
+
+Tindakan:
+- Memperbaiki posisi welcome panel agar tidak menutupi navbar.
+
+--------------------------------------------------------------------
+20. SINKRONKAN DATA DENGAN CONTENT MD
+--------------------------------------------------------------------
+Perintah:
+"oke marik kite seusiakan data saya sama /home/tenkai/Obsidian Vault/3-Projects/WEB_PORTO/Portfolio Website Content.md"
+
+Tindakan:
+- Sinkronisasi konten HTML dengan content brief:
+  * Meta description.
+  * Deskripsi Resident dan About.
+  * Skills menjadi 7 kategori.
+  * Education: periode, program, GPA, INTRO/INTEL.
+  * Certifications menjadi 24 item.
+  * Experience: bullet tanggung jawab lengkap.
+  * Projects: 7 proyek sesuai urutan brief (Machine Learning Pipelines,
+    InventoTrack, Data Engineer, Personal Website, FOX in WINTER MOON,
+    Regsosek, Agricultural Census).
+  * CTA dipastikan ada.
+  * Section About lama (#about-details) dihapus.
+
+--------------------------------------------------------------------
+21. BUAT .gitignore
+--------------------------------------------------------------------
+Perintah:
+"oke buatkan saya gitgore yah dan akan saya push"
+
+Tindakan:
+- Membuat file .gitignore di root project.
+- Isi: OS files, editor/IDE, output Jekyll/GitHub Pages, dependency
+  lokal, env/secrets, dan log.
+
+--------------------------------------------------------------------
+22. PERBAIKI README.md
+--------------------------------------------------------------------
+Perintah:
+"fix read md ya agar sesaui degan upadate"
+
+Tindakan:
+- Memperbarui README.md sesuai kondisi project terbaru (Nocturne
+  Edition): tech stack, design system, struktur folder, fitur,
+  section overview, instalasi, deployment, dan catatan placeholder.
+- Memperbarui CLAUDE.md agar konsisten dengan kondisi terbaru.
+
+--------------------------------------------------------------------
+23. SIMPAN CATATAN PERINTAH KE TXT
+--------------------------------------------------------------------
+Perintah:
+"oke coba kamu simapan apa saja yang saya perintahakan ke pada kamu dalam betuk txt di folder ini"
+
+Tindakan:
+- Membuat file PERINTAH_USER.txt ini di root project.
+
+====================================================================
+CATATAN TAMBAHAN
+====================================================================
+- Semua jawaban menggunakan Bahasa Indonesia dengan istilah teknis
+  English seperlunya.
+- Tidak ada commit/push yang dilakukan oleh AI agent.
+- Asset yang ditambahkan user:
+  * Video/city-skyline.mp4
+  * images/Nocturnelogofarmers13-removebg-hd.png
+- File lain yang dibuat/diubah selama sesi:
+  * CLAUDE.md (baru)
+  * README.md (diperbarui)
+  * .gitignore (baru)
+  * index.html (diperbarui)
+  * style.css (diperbarui)
+  * PERINTAH_USER.txt (baru, file ini)
+====================================================================

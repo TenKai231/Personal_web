@@ -2,7 +2,7 @@ document.addEventListener("DOMContentLoaded", () => {
   // ========== 1. TYPING ANIMATION (NO GLITCH VERSION) ==========
   const typingText = document.querySelector(".text2");
   const words = [
-    "Information Systems Student",
+    "Computerized accounting Student",
     "Data Engineering Enthusiast",
     "Cloud Technology Learner",
   ];
